@@ -10,3 +10,5 @@
 - Risk Assessment: Identify and evaluate potential risks.
 - Risk Mitigation or Control: Implement strategies to reduce or mitigate risks.
 - Risk Monitoring and Review: Continuously assess and adjust measures to maintain security.
+
+source: https://chat.openai.com/c/629bc9be-faa5-42f5-9b62-751c7ed43c36
