@@ -4,3 +4,5 @@ A Security Orchestration, Automation, and Response (SOAR) solution enables secur
 A SOAR solution integrates into the Incident Response process by automating detection, analysis, and response tasks, accelerating incident resolution. It centralizes workflows, orchestrates actions across security tools, and provides real-time insights, enhancing the overall effectiveness of incident handling.
 ## Things I want to know more about:
 SOAR, Splunk
+
+source: https://chat.openai.com/c/d87b39b7-2360-4ce8-8dfb-55f5e182387e 
