@@ -6,3 +6,5 @@ Tracking PowerShell’s activities
 Countering obfuscation and behavior monitoring
 ## Things I want to know more about:
 PowerShell, RCE
+
+source: https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/tracking-detecting-and-thwarting-powershell-based-malware-and-attacks 
