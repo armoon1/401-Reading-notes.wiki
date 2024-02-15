@@ -11,3 +11,5 @@ Modifying logs
 Erasing command history
 ## Things I want to know more about:
 RCE, PowerShell Empire, clearing logs
+
+source: https://chat.openai.com/c/d90a6ab9-0080-4797-91b7-4646311cdc7f
