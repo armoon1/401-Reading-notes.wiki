@@ -1,0 +1,8 @@
+## How are Threat Hunting and Pentesting different?
+Threat hunting is a proactive approach to identifying security threats within an organization's network through continuous analysis and investigation. Pentesting, on the other hand, simulates real-world cyberattacks to uncover vulnerabilities in systems and applications. While threat hunting aims to detect and mitigate potential threats before they cause harm, pentesting helps assess the effectiveness of existing security measures and prioritize remediation efforts. Both practices are crucial for maintaining a robust cybersecurity posture in today's evolving threat landscape.
+## What is the primary objective of Threat Hunting?
+The primary objective of Threat Hunting is to proactively search for and identify security threats or anomalies within an organization's network or systems before they can cause harm.
+## Your organization has a fully functioning SOC but not active Threat Hunting. How would you advocate for your security organization to start Threat Hunting activities?
+I'd emphasize that while a SOC is reactive, threat hunting adds a proactive layer, detecting threats that bypass traditional defenses. Highlighting its ability to uncover hidden threats and reduce dwell time, I'd stress how threat hunting complements the SOC's capabilities, enhancing overall security posture. Demonstrating the potential to mitigate risks earlier and prevent breaches, I'd propose starting with pilot projects to showcase its value before scaling up. Finally, I'd outline the benefits of threat hunting in staying ahead of evolving threats and meeting compliance requirements, ultimately making a compelling case for its implementation.
+
+source: https://chat.openai.com/c/910aa881-7ade-42e8-8e66-890a018f66aa 
