@@ -1,9 +1,9 @@
 ## Explain how a cross-site scripting attack works in non-technical terms.
 A cross-site scripting attack tricks a website into running malicious code, allowing the attacker to manipulate what users see or do on that site, potentially accessing their data or even taking over their account.
 ## What are the three types of XSS attacks?
-[Reflected XSS](https://portswigger.net/web-security/cross-site-scripting#reflected-cross-site-scripting), where the malicious script comes from the current HTTP request.
-[Stored XSS](https://portswigger.net/web-security/cross-site-scripting#stored-cross-site-scripting), where the malicious script comes from the website's database.
-[DOM-based XSS](https://portswigger.net/web-security/cross-site-scripting#dom-based-cross-site-scripting), where the vulnerability exists in client-side code rather than server-side code.
+Reflected XSS: where the malicious script comes from the current HTTP request.
+Stored XSS: where the malicious script comes from the website's database.
+DOM-based XSS: where the vulnerability exists in client-side code rather than server-side code.
 ## If an attacker successfully exploits a XSS vulnerability, what malicious actions would they be able to perform?
 If an attacker successfully exploits a XSS vulnerability, they could perform various malicious actions, including stealing users' sensitive information such as passwords or cookies, manipulating the content users see on the website, redirecting users to phishing sites, or even taking control of users' accounts to perform unauthorized actions.
 ## What are some security controls that can be implemented to prevent XSS attacks?
