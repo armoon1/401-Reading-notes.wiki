@@ -10,3 +10,4 @@ Traditional spider and AJAX spider
 The traditional Spider in ZAP is ideal for static websites, while the Ajax Spider is best for dynamic web applications with heavy JavaScript usage.
 ## Things I want to know more about
 ZAP
+source: https://www.zaproxy.org/getting-started/ 
